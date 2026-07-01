@@ -1,7 +1,7 @@
 {
   "Type" : "AWS::S3::Bucket",
   "Properties" : {
-      "AbacStatus" : String,
+      "AbacStatus" : Boolean,
       "AccelerateConfiguration" : AccelerateConfiguration,
       "AccessControl" : String,
       "AnalyticsConfigurations" : [ AnalyticsConfiguration, ... ],
